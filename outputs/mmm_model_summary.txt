@@ -1,0 +1,12 @@
+R² = 0.541
+Coefficients:
+      intercept:  17.1511
+     sat_search:  1.8915
+     sat_social: -1.1038
+    sat_display: -1.9715
+      sat_email: -0.4130
+         sat_tv:  2.1184
+sat_direct_mail: -1.1655
+    seasonality:  0.3305
+            wac: -0.9824
+           econ:  0.6360
